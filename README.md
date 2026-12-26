@@ -1,48 +1,56 @@
-# ⚡️ Dheeraj Shetty
-### Bridging Business Intelligence with Artificial Intelligence
+# Dheeraj Shetty
 
-I build systems that sit at the intersection of high-fidelity analytics and intelligent automation. Graduated with **M.S. in Business Analytics & AI** from American University, focusing on transforming complex data architectures into actionable business ecosystems.
+**I build AI agents, automations and workflows.**
 
----
+I work at the Institute for Applied AI at American University, building AI workflows that other teams reuse and checking what the AI writes against its sources. Before that I worked on the university's move to Workday Student, and in vendor operations at Amazon. I have an MS in Business Analytics and AI.
 
-### About Me
-I view data not just as a series of static reports, but as a foundation for building automated, self-optimizing business systems.
+**[Portfolio](https://dheerajshetty07.github.io/)** &emsp; **[LinkedIn](https://www.linkedin.com/in/dheerajshetty-analytics/)** &emsp; **[Email](mailto:dheerajshetty07@gmail.com)**
 
-- **Systems Thinking**: Supported Workday ERP implementations and data conversion at American University's Office of IT.
-- **Predictive Intelligence**: Developing models that forecast market shifts and optimize KPIs in real-time.
-- **Experimental Edge**: Exploring the social and economic impact of AI through computational text analytics and sentiment modeling.
+## Featured projects
 
----
-
-### 🚀 Featured Projects
-
-| Project | Focus | Stack |
-| :--- | :--- | :--- |
-| **[Frontier AI Index](https://frontier-ai-index.vercel.app/)** | Platform for tracking prices, launches and scores for 100+ AI models, with prices checked at the source for quicker decisions. | Next.js, TypeScript, GitHub Actions |
-| **[H1B Compass](https://github.com/dheerajshetty07/h1b-compass)** | Policy and wage-strategy platform that helps international students understand H-1B rules and plan decisions with confidence. [Live demo](https://h1b-compass-sigma.vercel.app/) | Federal Register, OFLC, BLS OEWS, O*NET, Census Data |
-| **[Ad-Optimized ROAS](https://github.com/dheerajshetty07/Ad-Spend-Optimization-ROAS-Forecasting)** | Predictive budget pacing and bid optimization for Amazon Sponsored products. | Python, Scikit-Learn, Pandas |
-| **[AI Sentiment Analytics](https://github.com/dheerajshetty07/AI-Employment-Sentiment-Text-Analytics)** | Large-scale text analysis of public discourse on AI-driven job displacement. | LDA Modeling, BERT, VADER, Media APIs |
-| **[Digital Transformation](https://github.com/dheerajshetty07/Dell-Perpetual-to-Subscription-P2S-Project)** | Optimizing Quote-to-Cash processes for Dell Technologies' shift to subscription models. | Business Process Design, ERP Ops |
-
----
-
-### 🛠️ The Toolbelt
-
-I work at the intersection of analytics, AI and automation
-
-- **Programming** — Python, SQL, TypeScript, Next.js, R
-- **Data & BI** — Tableau, Power BI, DAX, Alteryx Designer, Excel
-- **Web & App Development** — React, Next.js, Node.js, Dash, Plotly, Tailwind CSS
-- **Databases & Systems** — PostgreSQL, Microsoft SQL Server, SQLite, Workday ERP, sFTP workflows
-- **Cloud & Deployment** — AWS, Azure, Vercel, GitHub Pages
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=py,r,anaconda,react,html,css,nextjs,ts,mysql,postgres,git,aws,azure,supabase,vscode&theme=dark" />
+<p>
+  <a href="https://frontier-ai-index.vercel.app/"><img src="images/frontier-ai-index.webp" width="32%" alt="Frontier AI Index home page"></a>
+  <a href="https://h1b-compass-sigma.vercel.app/"><img src="images/h1b-compass.webp" width="32%" alt="H1B Compass home page"></a>
+  <a href="https://cordexa-voice-agent.vercel.app/"><img src="images/maya.webp" width="32%" alt="Maya voice agent home page"></a>
 </p>
 
----
+**Frontier AI Index** ([live site](https://frontier-ai-index.vercel.app/), [code](https://github.com/dheerajshetty07/frontier-ai-index))<br>
+Compares AI models on price and test scores. A pipeline reads prices from the labs' own pages, checks them against independent sources and shows where they disagree.<br>
+<sub>Next.js, TypeScript, GitHub Actions</sub>
 
-### 🌐 Beyond the Code
-I'm passionate about **Decision Intelligence** the practice of modeling how humans and machines make choices. When I'm not building, I'm likely exploring the next frontier tech.
+**H1B Compass** ([live site](https://h1b-compass-sigma.vercel.app/), [code](https://github.com/dheerajshetty07/h1b-compass))<br>
+Shows where a job offer falls in the H-1B wage levels today, and an estimate under the rule that takes effect in February 2027. It uses official government data.<br>
+<sub>Next.js, TypeScript, PostgreSQL</sub>
 
-[**LinkedIn**](https://www.linkedin.com/in/dheerajshetty-analytics/) &nbsp; • &nbsp; [**Portfolio**](https://dheerajshetty07.github.io/) &nbsp; • &nbsp; [**Email**](mailto:dheerajshetty07@gmail.com)
+**Maya, AI Voice Agent** ([start a call](https://cordexa-voice-agent.vercel.app/), [code](https://github.com/dheerajshetty07/cordexa-voice-agent))<br>
+A receptionist you talk to in the browser. The agent answers questions, books an appointment and confirms it out loud. The clinic is fictional.<br>
+<sub>LiveKit, Gemini Live, Python</sub>
+
+## Automations
+
+Built in n8n. [Run a sample of each one](https://dheerajshetty07.github.io/#automations) in your browser, or open the workflow file below.
+
+| Workflow | What it does |
+| :--- | :--- |
+| [Daily AI News Digest](https://github.com/dheerajshetty07/dheerajshetty07.github.io/blob/main/workflows/news-digest.json) | Reads AI news feeds, ranks the stories and sends one short summary to Telegram |
+| [WhatsApp Concierge](https://github.com/dheerajshetty07/dheerajshetty07.github.io/blob/main/workflows/whatsapp-concierge.json) | Books appointments, answers questions and hands the chat to a person when asked |
+| [Instagram Assistant](https://github.com/dheerajshetty07/dheerajshetty07.github.io/blob/main/workflows/instagram-assistant.json) | Sorts and answers direct messages, and flags the ones that need a person |
+| [Extract Text From Anything](https://github.com/dheerajshetty07/dheerajshetty07.github.io/blob/main/workflows/extract-text.json) | Turns a photo, PDF or document into clean text and a short summary |
+| [Portfolio Statement Analyzer](https://github.com/dheerajshetty07/dheerajshetty07.github.io/blob/main/workflows/statement-analyzer.json) | Reads investment statements and emails the balances, holdings and anything that needs a closer look |
+| [Job Hunt Automation](https://github.com/dheerajshetty07/dheerajshetty07.github.io/blob/main/workflows/job-hunt.json) | Finds roles that fit, tailors a resume to each one and emails the list |
+
+## Analytics and research
+
+- **[Next-day ROAS forecasting](https://github.com/dheerajshetty07/Ad-Spend-Optimization-ROAS-Forecasting):** predicts tomorrow's return on Amazon ad spend, to guide budgets and bids
+- **[AI and employment sentiment](https://github.com/dheerajshetty07/AI-Employment-Sentiment-Text-Analytics):** how Twitter, Reddit and the news talk about AI and jobs
+- **[Walmart freight analytics](https://github.com/dheerajshetty07/walmart-supply-chain-freight-analytics):** a Tableau dashboard on where freight moves and how
+- **[Dell perpetual to subscription](https://github.com/dheerajshetty07/Dell-Perpetual-to-Subscription-P2S-Project):** a quote-to-cash redesign for software sold by subscription
+
+[See all projects](https://dheerajshetty07.github.io/#more)
+
+## Tools
+
+**AI and automation:** n8n, Power Automate, Claude, ChatGPT, function calling<br>
+**Data:** SQL, Python, R, Excel, Alteryx, Tableau, Power BI<br>
+**Web:** TypeScript, React, Next.js, Node.js, Tailwind CSS<br>
+**Databases and cloud:** PostgreSQL, SQL Server, Supabase, Vercel, AWS, Azure
