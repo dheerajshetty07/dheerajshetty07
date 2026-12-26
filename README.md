@@ -54,3 +54,7 @@ Built in n8n. [Run a sample of each one](https://dheerajshetty07.github.io/#auto
 **Data:** SQL, Python, R, Excel, Alteryx, Tableau, Power BI<br>
 **Web:** TypeScript, React, Next.js, Node.js, Tailwind CSS<br>
 **Databases and cloud:** PostgreSQL, SQL Server, Supabase, Vercel, AWS, Azure
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=py,r,anaconda,react,html,css,nextjs,ts,mysql,postgres,git,aws,azure,supabase,vscode&theme=dark" alt="Python, R, Anaconda, React, HTML, CSS, Next.js, TypeScript, MySQL, PostgreSQL, Git, AWS, Azure, Supabase and VS Code icons" />
+</p>
