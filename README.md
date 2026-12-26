@@ -1,5 +1,3 @@
-# Dheeraj Shetty
-
 **I build AI agents, automations and workflows.**
 
 I bring 3+ years of operations experience at Amazon to applied AI. As a Senior Associate in Vendor Operations, I standardized vendor workflows across regions, analyzed pricing and compliance data, and automated recurring reports. At American University, I supported the migration to Workday Student and now build and test AI workflows at the Institute for Applied AI. I hold an MS in Business Analytics and AI.
