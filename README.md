@@ -20,7 +20,7 @@ Compares AI models on price and test scores. A pipeline reads prices from the la
 Shows where a job offer falls in the H-1B wage levels today, and an estimate under the rule that takes effect in February 2027. It uses official government data.<br>
 <sub>Next.js, TypeScript, PostgreSQL</sub>
 
-**Maya, AI Voice Agent** ([start a call](https://cordexa-voice-agent.vercel.app/), [code](https://github.com/dheerajshetty07/cordexa-voice-agent))<br>
+**Maya, AI Voice Agent** ([live demo](https://cordexa-voice-agent.vercel.app/), [code](https://github.com/dheerajshetty07/cordexa-voice-agent))<br>
 A receptionist you talk to in the browser. The agent answers questions, books an appointment and confirms it out loud. The clinic is fictional.<br>
 <sub>LiveKit, Gemini Live, Python</sub>
 
